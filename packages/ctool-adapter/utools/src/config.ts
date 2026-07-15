@@ -54,3 +54,14 @@ customCmds.set(
     ]
 )
 
+customCmds.set(
+    getTool('json').getFeature('json'),
+    [
+        {
+            "type": "regex",
+            "match": "/^\\s*[\\[{]/",
+            "minLength": 2,
+        },
+    ],
+)
+
